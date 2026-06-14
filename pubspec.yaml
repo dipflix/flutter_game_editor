@@ -1,0 +1,33 @@
+name: flutter_game_editor
+description: MVP Flutter Vulkan game editor.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.4
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  flutter_vulkan:
+    git:
+      url: https://github.com/dipflix/flutter_vulkan.git
+      ref: main
+  dart_vulkan:
+    git:
+      url: https://github.com/dipflix/dart_vulkan.git
+      ref: main
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/shaders/mesh3d.vert.spv
+    - assets/shaders/mesh3d.frag.spv
